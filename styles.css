@@ -75,7 +75,7 @@ section.links a {
   gap: 12px;
   color: var(--snow);
   text-decoration: none;
-  font-size: 1.2rem;
+  font-size: 1.35rem;
   line-height: 2;
   width: 100%;
   height: 70px;
@@ -84,8 +84,8 @@ section.links a {
 }
 
 section.links a img {
-  width: 1.2rem;
-  height: 1.2rem;
+  width: 1.4rem;
+  height: 1.4rem;
 }
 
 footer {
@@ -93,6 +93,32 @@ footer {
   background: var(--medium-gray);
   border-top: 1px solid var(--light-gray);
   width: 100%;
-  padding: 1rem;
+  padding: 1.8rem 1rem;
   font-size: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
 }
+
+footer div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.8rem;
+  flex-wrap: wrap;
+}
+
+footer div a{
+  color: var(--snow);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1rem;
+}
+
+footer div a span{
+  font-size: 1.5rem;
+}
+
