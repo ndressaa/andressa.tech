@@ -88,6 +88,15 @@ section.links a img {
   height: 1.4rem;
 }
 
+.resume {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 2rem;
+  line-height: 1.4rem;
+}
+
 footer {
   color: var(--snow);
   background: var(--medium-gray);
