@@ -109,7 +109,7 @@ footer div {
   flex-wrap: wrap;
 }
 
-footer div a{
+footer div a {
   color: var(--snow);
   text-decoration: none;
   display: flex;
@@ -118,8 +118,12 @@ footer div a{
   font-size: 1rem;
 }
 
-footer div a span{
+footer div a span {
   font-size: 1.5rem;
+}
+
+small {
+  max-width: 70vw;
 }
 
 small a {
